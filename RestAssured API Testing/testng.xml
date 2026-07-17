@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Sprint__4">
+  <test name="Authentication Tests">
+  	<classes>
+  		<class name="RestAssured.Sprint_4.test.AuthTests"></class></classes></test>
+  <test name="Booking API Tests">
+  	<classes>
+  		<class name="RestAssured.Sprint_4.test.BookingTests"></class></classes></test></suite>

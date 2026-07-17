@@ -1,0 +1,330 @@
+{
+	"id": "24ad8ea0-c7f5-43e2-80cd-9371fca42469",
+	"name": "Sprint_3",
+	"timestamp": "2025-08-03T19:37:37.328Z",
+	"collection_id": "46920736-5dba18ef-a32d-463d-9a67-dd3111ac2201",
+	"folder_id": 0,
+	"environment_id": "46920736-557ccbb1-923e-4f61-82d3-0bd83bfaa860",
+	"totalPass": 18,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-08-03T19:37:34.290Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "096a3d21-2210-4729-be99-523b76a83bfa",
+			"name": "auth_code",
+			"url": "https://webapps.tekstac.com/OAuthRestApi/webapi/auth/login",
+			"time": 741,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Auth Code received": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Auth Code received": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				741
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Auth Code received": true
+				}
+			]
+		},
+		{
+			"id": "f6e574c6-2586-4471-8b70-efaa2ea041a0",
+			"name": "access_token",
+			"url": "https://webapps.tekstac.com/OAuthRestApi/webapi/auth/token",
+			"time": 142,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Access Token received": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Access Token received": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				142
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Access Token received": true
+				}
+			]
+		},
+		{
+			"id": "99fc2011-88e5-41dd-8036-9e9cae06b6c4",
+			"name": "Add User",
+			"url": "https://webapps.tekstac.com/HotelAPI/UserService/addUser",
+			"time": 222,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"User is added": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"User is added": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				222
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"User is added": true
+				}
+			]
+		},
+		{
+			"id": "f5fe532e-e34a-4569-a19f-451dc85d48fb",
+			"name": "View User LIst",
+			"url": "https://webapps.tekstac.com/HotelAPI/UserService/viewUserList",
+			"time": 123,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response body is a JSON array": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is a JSON array": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				123
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response body is a JSON array": true
+				}
+			]
+		},
+		{
+			"id": "955cca2b-dcde-484a-9899-62cba59fd9dc",
+			"name": "View User by Id",
+			"url": "https://webapps.tekstac.com/HotelAPI/UserService/viewUserById/10001",
+			"time": 111,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Required User is retrieved": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Required User is retrieved": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				111
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Required User is retrieved": true
+				}
+			]
+		},
+		{
+			"id": "ff7845c7-1a0b-4631-9ee7-46b97bb4d4f5",
+			"name": "View User by Gender",
+			"url": "https://webapps.tekstac.com/HotelAPI/UserService/viewUserByGender/Male",
+			"time": 86,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response body is a JSON array": true,
+				"Only selected Gender is present": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response body is a JSON array": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Only selected Gender is present": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				86
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response body is a JSON array": true,
+					"Only selected Gender is present": true
+				}
+			]
+		},
+		{
+			"id": "24540bf3-9035-44c1-a620-5b889e171ab3",
+			"name": "Update UserNumber",
+			"url": "https://webapps.tekstac.com/HotelAPI/UserService/updateUserNumber",
+			"time": 146,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"User of Phone Number to be updated is present": true,
+				"UserNumber is updated successfully": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"User of Phone Number to be updated is present": {
+					"pass": 1,
+					"fail": 0
+				},
+				"UserNumber is updated successfully": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				146
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"User of Phone Number to be updated is present": true,
+					"UserNumber is updated successfully": true
+				}
+			]
+		},
+		{
+			"id": "c6c8ac63-f000-41df-9314-32dbf7e39293",
+			"name": "Delete User by Id",
+			"url": "https://webapps.tekstac.com/HotelAPI/UserService/deleteUserById/10001",
+			"time": 221,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"User is deleted successfully": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"User is deleted successfully": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				221
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"User is deleted successfully": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 1792,
+	"collection": {
+		"requests": [
+			{
+				"id": "096a3d21-2210-4729-be99-523b76a83bfa",
+				"method": "POST"
+			},
+			{
+				"id": "f6e574c6-2586-4471-8b70-efaa2ea041a0",
+				"method": "POST"
+			},
+			{
+				"id": "99fc2011-88e5-41dd-8036-9e9cae06b6c4",
+				"method": "POST"
+			},
+			{
+				"id": "f5fe532e-e34a-4569-a19f-451dc85d48fb",
+				"method": "GET"
+			},
+			{
+				"id": "955cca2b-dcde-484a-9899-62cba59fd9dc",
+				"method": "GET"
+			},
+			{
+				"id": "ff7845c7-1a0b-4631-9ee7-46b97bb4d4f5",
+				"method": "GET"
+			},
+			{
+				"id": "24540bf3-9035-44c1-a620-5b889e171ab3",
+				"method": "PUT"
+			},
+			{
+				"id": "c6c8ac63-f000-41df-9314-32dbf7e39293",
+				"method": "DELETE"
+			}
+		]
+	}
+}

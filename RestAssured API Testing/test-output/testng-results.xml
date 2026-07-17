@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="8" total="16" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-11T09:24:01Z" name="Default suite" finished-at="2025-08-11T09:24:08Z" duration-ms="7048">
+    <groups>
+    </groups>
+    <test started-at="2025-08-11T09:24:01Z" name="Default test" finished-at="2025-08-11T09:24:08Z" duration-ms="7048">
+      <class name="RestAssured.Sprint_4.test.AuthTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RestAssured.Sprint_4.test.AuthTests@1bab8268]" started-at="2025-08-11T14:54:01Z" name="setUp" finished-at="2025-08-11T14:54:01Z" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testGetAuthCode()[pri:1, instance:RestAssured.Sprint_4.test.AuthTests@1bab8268]" started-at="2025-08-11T14:54:01Z" name="testGetAuthCode" description="Verify a valid auth code can be obtained" finished-at="2025-08-11T14:54:05Z" duration-ms="3602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAuthCode -->
+        <test-method signature="testGetAccessToken()[pri:2, instance:RestAssured.Sprint_4.test.AuthTests@1bab8268]" started-at="2025-08-11T14:54:05Z" name="testGetAccessToken" description="Verify an access token can be obtained with a valid auth code" finished-at="2025-08-11T14:54:05Z" duration-ms="490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAccessToken -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:RestAssured.Sprint_4.test.AuthTests@1bab8268]" started-at="2025-08-11T14:54:08Z" name="tearDown" finished-at="2025-08-11T14:54:09Z" duration-ms="505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- RestAssured.Sprint_4.test.AuthTests -->
+      <class name="RestAssured.Sprint_4.test.UserTests">
+        <test-method signature="testAddUser()[pri:3, instance:RestAssured.Sprint_4.test.UserTests@a307a8c]" started-at="2025-08-11T14:54:05Z" name="testAddUser" description="Verify a new user can be added successfully" finished-at="2025-08-11T14:54:05Z" duration-ms="445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddUser -->
+        <test-method signature="testViewUserList()[pri:4, instance:RestAssured.Sprint_4.test.UserTests@a307a8c]" started-at="2025-08-11T14:54:05Z" name="testViewUserList" description="Verify all users can be retrieved" finished-at="2025-08-11T14:54:06Z" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewUserList -->
+        <test-method signature="testViewUserById()[pri:5, instance:RestAssured.Sprint_4.test.UserTests@a307a8c]" started-at="2025-08-11T14:54:06Z" name="testViewUserById" description="Verify a specific user can be retrieved by ID" finished-at="2025-08-11T14:54:06Z" duration-ms="500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewUserById -->
+        <test-method signature="testViewUserByGender()[pri:6, instance:RestAssured.Sprint_4.test.UserTests@a307a8c]" started-at="2025-08-11T14:54:06Z" name="testViewUserByGender" description="Verify users can be viewed by gender" finished-at="2025-08-11T14:54:07Z" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewUserByGender -->
+        <test-method signature="testUpdateUserNumber()[pri:7, instance:RestAssured.Sprint_4.test.UserTests@a307a8c]" started-at="2025-08-11T14:54:07Z" name="testUpdateUserNumber" description="Verify a user&#039;s phone number can be updated" finished-at="2025-08-11T14:54:08Z" duration-ms="811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserNumber -->
+        <test-method signature="testDeleteUserById()[pri:8, instance:RestAssured.Sprint_4.test.UserTests@a307a8c]" started-at="2025-08-11T14:54:08Z" name="testDeleteUserById" description="Verify a user can be deleted by ID" finished-at="2025-08-11T14:54:08Z" duration-ms="372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserById -->
+      </class> <!-- RestAssured.Sprint_4.test.UserTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
